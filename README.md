@@ -1,9 +1,10 @@
+ HEAD
 
-# WEEK 1 ASSIGNMENT – INTRODUCTION TO AI
+ WEEK 1 ASSIGNMENT – INTRODUCTION TO AI
 
-## Part A: AI Use-Case Brief
+Part A: AI Use-Case Brief
 
-### Project: Crop Disease Detection in Kenya
+ Project: Crop Disease Detection in Kenya
 
 **1. The Problem**
 - Crop diseases affect farmers in Kenya.
@@ -28,6 +29,9 @@
 - AI may make incorrect predictions if the training data is limited or inaccurate.
 - This could cause farmers to use the wrong treatment.
 
-## Part B: NumPy Notebook
+ Part B: NumPy Notebook
 
 The file `week1_numpy.ipynb` contains the NumPy exercises and calculations.
+
+ week1-ai-assignment
+ec7d57c37adc983900eb19694e55b151d16d2b67
